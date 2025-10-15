@@ -1,0 +1,8 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Insiders\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(548,5): warning MSB8028: The intermediate directory (Debug\) contains files shared from another project (Teat1.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  main.cpp
+C:\Users\dp4rk\source\repos\Teat1\Teat1\include\GLFW\glfw3.h(3235,1): warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+  (compiling source file 'main.cpp')
+  
+C:\Users\dp4rk\source\repos\Teat1\Teat1\main.cpp(23,75): warning C4100: 'mods': unreferenced parameter
+C:\Users\dp4rk\source\repos\Teat1\Teat1\main.cpp(23,55): warning C4100: 'sc': unreferenced parameter
+  Teat1.vcxproj -> C:\Users\dp4rk\source\repos\Teat1\Debug\Cubeman_Swimming.exe

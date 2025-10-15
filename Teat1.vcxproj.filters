@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="shaders">
+      <UniqueIdentifier>{2582841d-9f70-4be9-bdba-f940ba5f562f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders\Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="shaders\Source Files\core">
+      <UniqueIdentifier>{b0d0fde1-e599-4d04-be3c-1da21d952eb1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders\Source Files\scene">
+      <UniqueIdentifier>{5e20ddcf-2d7c-41bf-bef0-746cb4e6c4e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders\Source Files\anim">
+      <UniqueIdentifier>{48fe8dae-f808-4efa-9e51-4bbade543790}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders\Source Files\camera">
+      <UniqueIdentifier>{6dfeadd9-4859-4d39-b97b-90c7fd95aca8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders\Source Files\app">
+      <UniqueIdentifier>{caae0beb-32f0-4b7b-8425-55115a0a5a08}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="..\..\..\..\Downloads\glad\src\glad.c" />
+    <ClCompile Include="Shader.cpp">
+      <Filter>shaders\Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="Cube.cpp">
+      <Filter>shaders\Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="Node.cpp">
+      <Filter>shaders\Source Files\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Pose.cpp">
+      <Filter>shaders\Source Files\anim</Filter>
+    </ClCompile>
+    <ClCompile Include="Animator.cpp">
+      <Filter>shaders\Source Files\anim</Filter>
+    </ClCompile>
+    <ClCompile Include="Skeleton.cpp">
+      <Filter>shaders\Source Files\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Cubeman.cpp">
+      <Filter>shaders\Source Files\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Mesh.cpp">
+      <Filter>shaders\Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera.cpp">
+      <Filter>shaders\Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="Interpolator.cpp">
+      <Filter>shaders\Source Files\anim</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Shader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Cube.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Node.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Pose.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Animator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Skeleton.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Cubeman.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Mesh.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Keyframe.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Interpolator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="basic.vert">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="basic.frag">
+      <Filter>shaders</Filter>
+    </None>
+  </ItemGroup>
+</Project>
